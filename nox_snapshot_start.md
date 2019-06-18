@@ -13,8 +13,11 @@ nox snapshot start [name] [flags]
 ### Options
 
 ```
-  -b, --body string   json body to send with this request
-  -h, --help          help for start
+  -b, --body string    json body to send with this request
+  -h, --help           help for start
+  -n, --notify         Send notification to slack
+  -s, --slack string   Slack webhook to send snapshot failures to
+  -w, --wait           Wait for completion of snapshot
 ```
 
 ### Options inherited from parent commands

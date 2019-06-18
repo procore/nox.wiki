@@ -15,6 +15,7 @@ nox snapshot restore [name] [flags]
 ```
   -b, --body string   json body to send with this request
   -h, --help          help for restore
+  -w, --wait          Wait for completion of restore
 ```
 
 ### Options inherited from parent commands
